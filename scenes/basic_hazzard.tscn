@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ce5ki2kj7bg2t"]
+
+[ext_resource type="Script" uid="uid://p72t8jecocob" path="res://scripts/basic_hazzard.gd" id="1_1do0x"]
+[ext_resource type="Texture2D" uid="uid://5voytg1uh8k0" path="res://EVIL godot.png" id="2_g2mka"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h1les"]
+
+[node name="Basic hazzard" type="Area2D" unique_id=610698279]
+script = ExtResource("1_1do0x")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=291230005]
+scale = Vector2(0.16327143, 0.16000038)
+texture = ExtResource("2_g2mka")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=71921119]
+shape = SubResource("RectangleShape2D_h1les")

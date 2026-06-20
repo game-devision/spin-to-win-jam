@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://ceutcsufta8kg"]
+
+[ext_resource type="Script" uid="uid://dcttf3f0vr3vm" path="res://scripts/basic_bad_guy.gd" id="1_f5pn7"]
+[ext_resource type="Texture2D" uid="uid://5voytg1uh8k0" path="res://EVIL godot.png" id="1_g5p7n"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_f5pn7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pivyj"]
+
+[node name="Basic bad guy" type="RigidBody2D" unique_id=454962095]
+script = ExtResource("1_f5pn7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1107292442]
+shape = SubResource("CircleShape2D_f5pn7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1493602700]
+position = Vector2(0, 1)
+scale = Vector2(0.14062499, 0.125)
+texture = ExtResource("1_g5p7n")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1965166059]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1094961721]
+shape = SubResource("CircleShape2D_pivyj")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
