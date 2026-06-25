@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cu7djyx4gb5bs"]
 
 [ext_resource type="Script" uid="uid://ctscpvsfmrpv3" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Texture2D" uid="uid://5voytg1uh8k0" path="res://EVIL godot.png" id="2_ekxnf"]
 
 [node name="Main Menu" type="Control" unique_id=75692789]
 layout_mode = 3
@@ -37,4 +38,34 @@ text = "Evil Button"
 layout_mode = 2
 text = "Quit"
 
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=72503947]
+visible = false
+position = Vector2(330, 106)
+texture = ExtResource("2_ekxnf")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D" unique_id=1215953912]
+position = Vector2(330, 106)
+texture = ExtResource("2_ekxnf")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D" unique_id=1892868788]
+position = Vector2(261, 264)
+texture = ExtResource("2_ekxnf")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D" unique_id=787219145]
+position = Vector2(64, -334)
+texture = ExtResource("2_ekxnf")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=1017651033]
+position = Vector2(-521, 355)
+texture = ExtResource("2_ekxnf")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=1739300194]
+position = Vector2(-298, -102)
+texture = ExtResource("2_ekxnf")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=2075398193]
+position = Vector2(-59, -263)
+texture = ExtResource("2_ekxnf")
+
 [connection signal="button_up" from="VBoxContainer/Button" to="." method="_on_button_button_up"]
+[connection signal="button_down" from="VBoxContainer/Button2" to="." method="_on_button_2_button_down"]

@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://bje6pntemk7ob" path="res://scenes/player.tscn" id="3_sugp2"]
 [ext_resource type="PackedScene" uid="uid://ce5ki2kj7bg2t" path="res://scenes/basic_hazzard.tscn" id="5_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://ceutcsufta8kg" path="res://scenes/basic_bad_guy.tscn" id="6_tefeu"]
+[ext_resource type="PackedScene" uid="uid://hh0hohvy8ybj" path="res://scenes/win_manager.tscn" id="7_tipki"]
+[ext_resource type="PackedScene" uid="uid://pr638doubbto" path="res://scenes/win_screen.tscn" id="8_85g3d"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0wfyh"]
 texture = ExtResource("1_o5qli")
@@ -169,3 +171,13 @@ scale = Vector2(0.2, 0.2)
 
 [node name="Basic bad guy" parent="." unique_id=454962095 instance=ExtResource("6_tefeu")]
 position = Vector2(-61, 176)
+
+[node name="Win manager" parent="." unique_id=1047517655 instance=ExtResource("7_tipki")]
+enemy_amount = 1
+
+[node name="Win screen" parent="." unique_id=748889234 instance=ExtResource("8_85g3d")]
+visible = false
+offset_left = -661.0
+offset_top = -279.0
+offset_right = -661.0
+offset_bottom = -279.0

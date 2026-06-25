@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://hh0hohvy8ybj"]
+
+[ext_resource type="Script" uid="uid://dexsttgop3f8x" path="res://win_manager.gd" id="1_lamti"]
+
+[node name="Win manager" type="Node2D" unique_id=1047517655]
+script = ExtResource("1_lamti")

@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://g8uup1t7p0md"]
+
+[ext_resource type="Script" uid="uid://cea7re11m6gkn" path="res://scripts/level_select.gd" id="1_3shnc"]
+
+[node name="Level select" type="Control" unique_id=2126468268]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3shnc")
+
+[node name="Panel" type="Panel" parent="." unique_id=495801183]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 117.0
+offset_right = 942.0
+offset_bottom = 482.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel" unique_id=146213339]
+layout_mode = 0
+offset_right = 713.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="Panel/HBoxContainer" unique_id=1768203531]
+layout_mode = 2
+text = "1"
+
+[node name="Button2" type="Button" parent="Panel/HBoxContainer" unique_id=1215117111]
+layout_mode = 2
+text = "2"
+
+[node name="Button3" type="Button" parent="Panel/HBoxContainer" unique_id=512967513]
+layout_mode = 2
+text = "3"
+
+[node name="Button4" type="Button" parent="Panel/HBoxContainer" unique_id=155273980]
+layout_mode = 2
+text = "4"
+
+[node name="Button5" type="Button" parent="Panel/HBoxContainer" unique_id=1238952455]
+layout_mode = 2
+text = "5"
+
+[connection signal="button_up" from="Panel/HBoxContainer/Button" to="." method="_on_button_button_up"]
+[connection signal="button_up" from="Panel/HBoxContainer/Button2" to="." method="_on_button_2_button_up"]
+[connection signal="button_up" from="Panel/HBoxContainer/Button3" to="." method="_on_button_3_button_up"]
+[connection signal="button_up" from="Panel/HBoxContainer/Button4" to="." method="_on_button_4_button_up"]
+[connection signal="button_up" from="Panel/HBoxContainer/Button5" to="." method="_on_button_5_button_up"]

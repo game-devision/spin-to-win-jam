@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c3tcojtqrenu7"]
+
+[ext_resource type="Texture2D" uid="uid://bqmc4plvupcmd" path="res://explode!!!.png" id="1_ujkah"]
+[ext_resource type="Script" uid="uid://dw6ew1mymglmc" path="res://scripts/exploding_dude.gd" id="2_cgytl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ebuqh"]
+radius = 10.198039
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xlwtg"]
+radius = 13.601471
+
+[node name="Exploding dude" type="RigidBody2D" unique_id=330226563]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=723478403]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_ujkah")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1082597625]
+shape = SubResource("CircleShape2D_ebuqh")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2084114200]
+script = ExtResource("2_cgytl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=600493331]
+shape = SubResource("CircleShape2D_xlwtg")
+
+[connection signal="area_entered" from="Area2D" to="Area2D" method="_on_area_entered"]

@@ -8,6 +8,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_pivyj"]
 
 [node name="Basic bad guy" type="RigidBody2D" unique_id=454962095]
+continuous_cd = 1
 script = ExtResource("1_f5pn7")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1107292442]

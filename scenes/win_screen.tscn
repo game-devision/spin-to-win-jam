@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://pr638doubbto"]
+
+[ext_resource type="Script" uid="uid://jejoa3w3we65" path="res://scripts/win_screen.gd" id="1_wv5lq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ebuqh"]
+font_size = 50
+
+[node name="Win screen" type="Control" unique_id=748889234 groups=["winscreen"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wv5lq")
+
+[node name="Label" type="Label" parent="." unique_id=1435032617]
+layout_mode = 0
+offset_left = 495.0
+offset_top = 93.0
+offset_right = 700.0
+offset_bottom = 162.0
+text = "You win!"
+label_settings = SubResource("LabelSettings_ebuqh")
+
+[node name="Button" type="Button" parent="." unique_id=1678429680]
+custom_minimum_size = Vector2(200, 60)
+layout_mode = 0
+offset_left = 496.0
+offset_top = 202.0
+offset_right = 696.0
+offset_bottom = 262.0
+text = "Level select"
+
+[node name="Button" type="Button" parent="Button" unique_id=1461607615]
+custom_minimum_size = Vector2(200, 60)
+layout_mode = 0
+offset_left = -1.0
+offset_top = 76.0
+offset_right = 199.0
+offset_bottom = 136.0
+text = "Main menu"
+
+[connection signal="button_up" from="Button" to="." method="_on_button_button_up"]
+[connection signal="button_up" from="Button/Button" to="." method="_on_button_button_up2"]

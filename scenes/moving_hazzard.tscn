@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://did4frtaj7q2p"]
+
+[ext_resource type="Script" uid="uid://bkr321a1f5gdm" path="res://scripts/moving_hazzard.gd" id="1_16osg"]
+[ext_resource type="Script" uid="uid://p72t8jecocob" path="res://scripts/basic_hazzard.gd" id="2_addx0"]
+[ext_resource type="Texture2D" uid="uid://5voytg1uh8k0" path="res://EVIL godot.png" id="3_8nfqq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ebuqh"]
+size = Vector2(128, 129)
+
+[node name="Moving hazzard" type="CharacterBody2D" unique_id=266106290]
+script = ExtResource("1_16osg")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1340549545]
+script = ExtResource("2_addx0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=34215402]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_ebuqh")
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=1813984928]
+texture = ExtResource("3_8nfqq")

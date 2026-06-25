@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bo2rociety1cc"]
+
+[ext_resource type="Script" uid="uid://duq4qgufptdk2" path="res://scripts/chase_enemy.gd" id="1_uyaf5"]
+[ext_resource type="Script" uid="uid://p72t8jecocob" path="res://scripts/basic_hazzard.gd" id="2_ws760"]
+[ext_resource type="Texture2D" uid="uid://bgcj5l23ypulv" path="res://demonic godot.png" id="3_7wcsp"]
+[ext_resource type="Script" uid="uid://b6fc8gkin2wk7" path="res://scripts/line_of_sight.gd" id="4_ws760"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ebuqh"]
+size = Vector2(129, 128)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xlwtg"]
+size = Vector2(144, 144)
+
+[node name="Chase enemy" type="CharacterBody2D" unique_id=1572489192]
+script = ExtResource("1_uyaf5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=661665898]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_ebuqh")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=154793305]
+script = ExtResource("2_ws760")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=667461948]
+position = Vector2(1, 1)
+shape = SubResource("RectangleShape2D_xlwtg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1858486179]
+texture = ExtResource("3_7wcsp")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=793794243]
+position = Vector2(3, 0)
+target_position = Vector2(10000, 0)
+script = ExtResource("4_ws760")
